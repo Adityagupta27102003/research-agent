@@ -6,6 +6,8 @@ An autonomous research agent that turns a question into a cited Markdown report.
 
 Built with **LangGraph** and **Claude** (with Claude's server-side web search tool, so no separate search API key is needed).
 
+Example output:
+
 ```text
 $ python -m research_agent "How are solid-state batteries progressing toward EV production?"
 
